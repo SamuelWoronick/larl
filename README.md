@@ -20,4 +20,4 @@ Once a model is published in compliance with the license, anyone may independent
 
 > Unless otherwise noted, the original code and articles in this project are licensed under the [Limited AI Reciprocity License 1.0](LICENSE.txt). Third-party materials retain their own terms.
 
-This summary is only a guide. The [full license](LICENSE.txt) governs.
+This summary is only a guide. The [full license](LICENSE.txt) governs appropriate use.
