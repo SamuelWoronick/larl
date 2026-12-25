@@ -1,6 +1,6 @@
 # Limited AI Reciprocity License 1.0
 
-The Limited AI Reciprocity License is an MIT-like permissive license for software, documentation, datasets, and other creative works, with a targeted reciprocity requirement for the development of qualifying artificial intelligence systems.
+The Limited AI Reciprocity License is an MIT-like license for software, documentation, datasets, and other creative works, with a targeted reciprocity requirement for the development of qualifying artificial intelligence systems.
 
 By adopting this license, you express the following:
 
